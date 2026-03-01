@@ -29,6 +29,10 @@ It simulates a real-world hotel water monitoring system and validates security, 
 - TLS / X.509 certificates
 - macOS / Linux environment
 
+## Outcome
+TLS encryption should be enabled by default on MQTT pipelines. 
+Testing confirms it eliminates trivial interception risk with no meaningful performance tradeoff.
+
 ## Why This Matters
 This mirrors real IoT risk in hospitality environments:  
 unencrypted control systems expose operational data, guest safety, and infrastructure to unnecessary risk.
@@ -37,4 +41,4 @@ The project focuses on **practical security decisions**, not theory.
 
 ## Author
 **Sam Sprague**  
-Junior Security Analyst  
+Junior Security Analyst | IoT & Cloud Security
