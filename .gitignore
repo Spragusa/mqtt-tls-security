@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Certificates / secrets
+certs/*key*.pem
+certs/*client*.pem
+certs/*private*.pem
+
+# OS junk
+.DS_Store
